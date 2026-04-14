@@ -2,7 +2,7 @@
 
 STRIX is a multi-broker trading and execution platform designed for active traders in Indian markets.
 
-## 🚀 Features
+## Features:
 
 - Multi-broker integration (Upstox, Zerodha, Dhan)
 - Real-time order execution
@@ -10,17 +10,17 @@ STRIX is a multi-broker trading and execution platform designed for active trade
 - Portfolio tracking
 - Strategy-based trading workflows
 
-## 📊 Charting & Analytics
+## Charting & Analytics:
 
 STRIX integrates advanced charting and technical analysis tools to help traders make informed decisions.
 
-## ⚙️ Technology Stack
+## Technology Stack:
 
 - ASP.NET (VB.NET)
 - JavaScript (Frontend)
 - Broker APIs for market data and execution
 
-## 🔗 Vision
+## Vision:
 
 To build a unified trading terminal that simplifies execution, analytics, and decision-making across multiple brokers.
 
